@@ -71,10 +71,10 @@ deploys, find the likely root cause, propose a fix from runbooks, then wait for 
 <td valign="top">
 
 ### 📊 [RAG CSV Chatbot](https://github.com/ozgekaplan12/Rag-csv-chatbot)
-Chat with a CSV file: hybrid retrieval, a reranker and a local LLM running on Ollama, with a vector store.
+Chat with a CSV file: hybrid retrieval, a reranker and a local LLM running on Ollama.
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Chroma](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 </td>
@@ -85,16 +85,6 @@ Chat with a CSV file: hybrid retrieval, a reranker and a local LLM running on Ol
 [Lead scraper](https://github.com/ozgekaplan12/n8n-overpass-lead-scraper): collects local business leads from OpenStreetMap.
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td valign="top" colspan="2">
-
-### 🏠 [AI Real Estate](https://github.com/ozgekaplan12/AI-Real-Estate)
-A real-estate app with AI-assisted search and listings.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 </td>
 </tr>
@@ -110,27 +100,27 @@ A real-estate app with AI-assisted search and listings.
 </td></tr>
 <tr><td width="22%" valign="middle"><b>🔌 MCP & skills</b></td><td>
 
-![MCP servers](https://img.shields.io/badge/MCP%20servers-111111?style=for-the-badge&logo=anthropic&logoColor=white) ![Claude Code skills](https://img.shields.io/badge/Claude%20Code%20skills-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white) ![Codex CLI](https://img.shields.io/badge/Codex%20CLI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Tool calling](https://img.shields.io/badge/Tool%20calling-0F766E?style=for-the-badge&logoColor=white)
+![MCP servers](https://img.shields.io/badge/MCP%20servers-111111?style=for-the-badge&logo=anthropic&logoColor=white) ![Claude Code skills](https://img.shields.io/badge/Claude%20Code%20skills-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![Codex CLI](https://img.shields.io/badge/Codex%20CLI-412991?style=for-the-badge&logo=openai&logoColor=white) ![Tool calling](https://img.shields.io/badge/Tool%20calling-0F766E?style=for-the-badge&logoColor=white)
 
 </td></tr>
 <tr><td width="22%" valign="middle"><b>🧪 LLM techniques</b></td><td>
 
-![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-7C3AED?style=for-the-badge&logoColor=white) ![Context engineering](https://img.shields.io/badge/Context%20engineering-7C3AED?style=for-the-badge&logoColor=white) ![Structured output](https://img.shields.io/badge/Structured%20output-6D28D9?style=for-the-badge&logoColor=white) ![Fine-tuning (LoRA)](https://img.shields.io/badge/Fine--tuning%20%28LoRA%29-DB2777?style=for-the-badge&logoColor=white) ![Evals](https://img.shields.io/badge/Evals-059669?style=for-the-badge&logoColor=white) ![LLM-as-judge](https://img.shields.io/badge/LLM--as--judge-059669?style=for-the-badge&logoColor=white)
+![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-7C3AED?style=for-the-badge&logoColor=white) ![Structured output](https://img.shields.io/badge/Structured%20output-6D28D9?style=for-the-badge&logoColor=white) ![Fine-tuning (LoRA)](https://img.shields.io/badge/Fine--tuning%20%28LoRA%29-DB2777?style=for-the-badge&logoColor=white) ![Evals](https://img.shields.io/badge/Evals-059669?style=for-the-badge&logoColor=white) ![LLM-as-judge](https://img.shields.io/badge/LLM--as--judge-059669?style=for-the-badge&logoColor=white)
 
 </td></tr>
 <tr><td width="22%" valign="middle"><b>📚 RAG</b></td><td>
 
-![Hybrid search](https://img.shields.io/badge/Hybrid%20search-2563EB?style=for-the-badge&logoColor=white) ![Reranking](https://img.shields.io/badge/Reranking-2563EB?style=for-the-badge&logoColor=white) ![Chunking](https://img.shields.io/badge/Chunking-1D4ED8?style=for-the-badge&logoColor=white) ![Embeddings](https://img.shields.io/badge/Embeddings-1D4ED8?style=for-the-badge&logoColor=white) ![GraphRAG](https://img.shields.io/badge/GraphRAG-0891B2?style=for-the-badge&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=for-the-badge&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Hybrid search](https://img.shields.io/badge/Hybrid%20search-2563EB?style=for-the-badge&logoColor=white) ![Reranking](https://img.shields.io/badge/Reranking-2563EB?style=for-the-badge&logoColor=white) ![Chunking](https://img.shields.io/badge/Chunking-1D4ED8?style=for-the-badge&logoColor=white) ![Embeddings](https://img.shields.io/badge/Embeddings-1D4ED8?style=for-the-badge&logoColor=white) ![GraphRAG](https://img.shields.io/badge/GraphRAG-0891B2?style=for-the-badge&logoColor=white)
 
 </td></tr>
 <tr><td width="22%" valign="middle"><b>🧠 Models</b></td><td>
 
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![GPT](https://img.shields.io/badge/GPT-412991?style=for-the-badge&logo=openai&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logoColor=white) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![Hermes](https://img.shields.io/badge/Hermes-5B21B6?style=for-the-badge&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white) ![GPT](https://img.shields.io/badge/GPT-412991?style=for-the-badge&logo=openai&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=for-the-badge&logoColor=white) ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 </td></tr>
 <tr><td width="22%" valign="middle"><b>🎙️ Voice, vision & data</b></td><td>
 
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white) ![Text-to-speech](https://img.shields.io/badge/Text--to--speech-000000?style=for-the-badge&logo=elevenlabs&logoColor=white) ![OCR](https://img.shields.io/badge/OCR-0E7490?style=for-the-badge&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Synthetic data](https://img.shields.io/badge/Synthetic%20data-9333EA?style=for-the-badge&logoColor=white) ![AutoML](https://img.shields.io/badge/AutoML-16A34A?style=for-the-badge&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=for-the-badge&logo=openai&logoColor=white) ![Text-to-speech](https://img.shields.io/badge/Text--to--speech-000000?style=for-the-badge&logo=elevenlabs&logoColor=white) ![OCR](https://img.shields.io/badge/OCR-0E7490?style=for-the-badge&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![Synthetic data](https://img.shields.io/badge/Synthetic%20data-9333EA?style=for-the-badge&logoColor=white) ![AutoML](https://img.shields.io/badge/AutoML-16A34A?style=for-the-badge&logoColor=white)
 
 </td></tr>
 </table>
