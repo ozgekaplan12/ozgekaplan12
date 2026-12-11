@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="How my agents work: a trigger starts the agent, the LLM plans, the agent acts with tools and memory, a human approves or asks for a revision, then the result ships.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E0B4B"/>
+      <stop offset="0.6" stop-color="#2E1065"/>
+      <stop offset="1" stop-color="#083344"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0891B2"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.08"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#A5F3FC"/>
+    </marker>
+    <clipPath id="round"><rect width="1200" height="380" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+
+    <!-- edges -->
+    <g stroke="#A5F3FC" stroke-opacity="0.75" stroke-width="2.5" fill="none" marker-end="url(#arr)">
+      <path id="p1" d="M218 190 L292 190"/>
+      <path id="p2" d="M448 190 L522 190"/>
+      <path id="p3" d="M678 190 L762 190"/>
+      <path id="p4" d="M938 190 L1002 190"/>
+      <path id="p5" d="M600 228 L600 268"/>
+      <path id="p6" d="M520 312 L370 312 L370 230"/>
+      <path id="p7" d="M850 132 L850 70 L370 70 L370 150" stroke-dasharray="7 6"/>
+    </g>
+    <g fill="#A5F3FC">
+      <circle r="5"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="1.4s" begin="0.35s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="1.4s" begin="0.7s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+      <circle r="5"><animateMotion dur="1.4s" begin="1.05s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+      <circle r="4" fill-opacity="0.8"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
+      <circle r="4" fill-opacity="0.8"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+    </g>
+
+    <g font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" fill="#ffffff" text-anchor="middle">
+      <!-- edge labels -->
+      <text x="610" y="60" font-size="15" font-weight="600" fill="#F9A8D4">revise</text>
+      <text x="970" y="178" font-size="15" font-weight="600" fill="#86EFAC">approve</text>
+      <text x="445" y="304" font-size="14" fill="#C4B5FD">recall context</text>
+
+      <!-- 1 trigger -->
+      <rect x="40" y="145" width="178" height="90" rx="45" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+      <text x="129" y="182" font-size="20" font-weight="700">⚡ Trigger</text>
+      <text x="129" y="208" font-size="14" fill-opacity="0.8">alert · brief · schedule</text>
+
+      <!-- 2 plan -->
+      <rect x="292" y="150" width="156" height="80" rx="16" fill="url(#hot)" stroke="#ffffff" stroke-opacity="0.5" stroke-width="1.5">
+        <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/>
+      </rect>
+      <text x="370" y="184" font-size="20" font-weight="700">🧠 Plan</text>
+      <text x="370" y="208" font-size="14" fill-opacity="0.9">LLM reasons</text>
+
+      <!-- 3 act -->
+      <rect x="522" y="150" width="156" height="80" rx="16" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+      <text x="600" y="184" font-size="20" font-weight="700">🛠️ Act</text>
+      <text x="600" y="208" font-size="14" fill-opacity="0.8">tools · MCP · browser</text>
+
+      <!-- memory -->
+      <rect x="520" y="270" width="160" height="80" rx="16" fill="url(#card)" stroke="#C4B5FD" stroke-opacity="0.5" stroke-width="1.5"/>
+      <text x="600" y="304" font-size="18" font-weight="700">📚 Memory</text>
+      <text x="600" y="328" font-size="14" fill-opacity="0.8">RAG · runbooks · brand</text>
+
+      <!-- human approval -->
+      <polygon points="850,132 938,190 850,248 762,190" fill="url(#card)" stroke="#F9A8D4" stroke-opacity="0.8" stroke-width="2"/>
+      <text x="850" y="186" font-size="17" font-weight="700">👤 Human</text>
+      <text x="850" y="207" font-size="14" fill-opacity="0.85">approval</text>
+
+      <!-- ship -->
+      <rect x="1002" y="150" width="160" height="80" rx="40" fill="#059669" fill-opacity="0.85" stroke="#86EFAC" stroke-opacity="0.8" stroke-width="1.5"/>
+      <text x="1082" y="186" font-size="19" font-weight="700">🚀 Ship</text>
+      <text x="1082" y="208" font-size="14" fill-opacity="0.9">fix · video · report</text>
+    </g>
+  </g>
+</svg>

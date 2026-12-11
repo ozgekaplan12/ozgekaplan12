@@ -25,16 +25,7 @@
 
 ## 🤖 How my agents work
 
-```mermaid
-flowchart LR
-    T([Trigger<br/>alert · brief · schedule]) --> P[Plan<br/>LLM]
-    P --> A[Act with tools<br/>logs · metrics · browser · TTS]
-    A --> K[(Memory &<br/>knowledge)]
-    K --> P
-    A --> H{Human<br/>approval}
-    H -- approve --> D([Ship the result])
-    H -- revise --> P
-```
+<img src="assets/agent-flow.svg" alt="How my agents work: trigger, plan, act with tools and memory, human approval, ship" width="100%">
 
 ## 🚀 Featured AI projects
 
